@@ -1,5 +1,7 @@
 # BTM9011EP
 
+BTM9011EP driver for STM32 HAL – Infineon MOTIX SPI full-bridge motor driver, non-blocking, FreeRTOS-compatible (C)
+
 STM32 HAL için tek BTM9011EP sürücüsü. Hedef: **Actuonix P8 `-S`** (2 kablolu,
 strok sonu limit switch'li) lineer aktüatörü iki uç nokta arasında sürmek.
 Tam hız veya PWM; ikisi de süreli ve kendi kendine frenler.
